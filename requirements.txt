@@ -1,0 +1,6 @@
+datasets
+openai
+scikit-learn
+pandas
+scipy
+matplotlib
