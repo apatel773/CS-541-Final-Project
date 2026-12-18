@@ -44,7 +44,7 @@ def run(client, model, n):
                 "prediction": parse(reply, {"yes", "no", "maybe"}),
                 "raw_reply": reply,
             })
-        print(f"Question {i}/{len(data)}")
+        print("Question", i, "of", len(data))
     return pd.DataFrame(row)
 
 
