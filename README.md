@@ -2,7 +2,7 @@
 Aditya Patel CS541 Final Project
 
  How Accurately Does AI Answer Medical Research Questions? Testing Llama 3.2
-
+ 
  **What I tested**
 1. **PubMedQA accuracy (Run 1):** 200 random questions from PubMedQA `pqa_labeled`, answered yes/no/maybe, with and without the abstract.
 2. **Likely hallucinations (Run 2):** the same 200 questions, but the model also gives a confidence score (0-100) and, with the abstract, a supporting quote. A wrong answer with confidence of 80 or more counts as "confident and wrong". A wrong answer is only a rough example for a hallucination, since PubMedQA has no hallucination labels.
