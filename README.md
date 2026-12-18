@@ -9,7 +9,7 @@ Aditya Patel CS541 Final Project
 3. **Disease identification:** 212 symptom descriptions with 22 possible diseases.
 
 **Files and What they do**: 
-- cs541project.py: Run 1. Asks Llama 3.2 the 200 PubMedQA questions with and without the abstract. 
+- evaluate.py: Run 1. Asks Llama 3.2 the 200 PubMedQA questions with and without the abstract. 
 - analyze.py: Reads `pubmedqa_results.csv`. Prints accuracy, 95% Wilson intervals, precision/recall/F1, confusion tables, the always-yes baseline, and more. 
 - hallucination.py: Run 2. Same 200 questions with confidence scores. 
 - diagnose.py: Disease identification on the symptom dataset. 
