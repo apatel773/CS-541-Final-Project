@@ -20,7 +20,7 @@ Aditya Patel CS541 Final Project
 3. Download the model: `ollama pull llama3.2` (make sure the Ollama app is running on your terminal)
 
 **How to Run the Code**
-- python cs541project.py --n 200
+- python evaluate.py --n 200
 - python analyze.py
 - python hallucination.py --n 200
 - python diagnose.py --n 212
