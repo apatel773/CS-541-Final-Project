@@ -32,7 +32,7 @@ Note: Use --n 10 to do a test run because when you run 200 samples, it takes lon
 PubMedQA: (`qiaojin/PubMedQA`, `pqa_labeled`, MIT license): Jin et al., 2019. https://aclanthology.org/D19-1259/
 Symptom to diagnosis: (`gretelai/symptom_to_diagnosis`, Apache-2.0): Gretel.ai, adapted from the Symptom2Disease dataset on Kaggle. https://huggingface.co/datasets/gretelai/symptom_to_diagnosis
 
-Important Note When Running the Files: 
+**Important Note When Running the Files**: 
 The model is Llama 3.2 running  through Ollama at temperature 0. The random sample uses seed 42.
 Use requirements.txt to make sure you have all Python packages. 
 
