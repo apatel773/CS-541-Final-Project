@@ -9,10 +9,10 @@ Aditya Patel CS541 Final Project
 3. **Disease identification:** 212 symptom descriptions with 22 possible diseases.
 
 **Files and What they do**: 
-cs541project.py: Run 1. Asks Llama 3.2 the 200 PubMedQA questions with and without the abstract. Writes `pubmedqa_results.csv`, `scores.csv`, `mistakes.csv`. |
-analyze.py: Reads `pubmedqa_results.csv`. Prints accuracy, 95% Wilson intervals, precision/recall/F1, confusion tables, the always-yes baseline, and more. Writes `examples.csv`, `accuracy.png`, `answers.png`
-hallucination.py: Run 2. Same 200 questions with confidence scores. 
-diagnose.py: Disease identification on the symptom dataset. 
+- cs541project.py: Run 1. Asks Llama 3.2 the 200 PubMedQA questions with and without the abstract. 
+- analyze.py: Reads `pubmedqa_results.csv`. Prints accuracy, 95% Wilson intervals, precision/recall/F1, confusion tables, the always-yes baseline, and more. 
+- hallucination.py: Run 2. Same 200 questions with confidence scores. 
+- diagnose.py: Disease identification on the symptom dataset. 
 
 **Setup**
 1. Install Python 3 and [Ollama](https://ollama.com).
@@ -20,21 +20,20 @@ diagnose.py: Disease identification on the symptom dataset.
 3. Download the model: `ollama pull llama3.2` (make sure the Ollama app is running on your terminal)
 
 **How to Run the Code**
-python cs541project.py --n 200
-python analyze.py
-python hallucination.py --n 200
-python diagnose.py --n 212
+- python cs541project.py --n 200
+- python analyze.py
+- python hallucination.py --n 200
+- python diagnose.py --n 212
 
-Note: Use --n 10 to do a test run because when you run 200 samples, it takes long. 
+- Note: Use --n 10 to do a test run because when you run 200 samples, it takes long. 
 
 **Data**
 
-PubMedQA: (`qiaojin/PubMedQA`, `pqa_labeled`, MIT license): Jin et al., 2019. https://aclanthology.org/D19-1259/
-Symptom to diagnosis: (`gretelai/symptom_to_diagnosis`, Apache-2.0): Gretel.ai, adapted from the Symptom2Disease dataset on Kaggle. https://huggingface.co/datasets/gretelai/symptom_to_diagnosis
+- PubMedQA: (`qiaojin/PubMedQA`, `pqa_labeled`, MIT license): Jin et al., 2019. https://aclanthology.org/D19-1259/
+- Symptom to diagnosis: (`gretelai/symptom_to_diagnosis`, Apache-2.0): Gretel.ai, adapted from the Symptom2Disease dataset on Kaggle. https://huggingface.co/datasets/gretelai/symptom_to_diagnosis
 
 **Important Note When Running the Files**: 
-The model is Llama 3.2 running  through Ollama at temperature 0. The random sample uses seed 42.
-Use requirements.txt to make sure you have all Python packages. 
-
-I wrote these scripts with some help from Claude(I put it in the comments where I used it) and it also helped me with fixing syntax errors and the test runs. I ran every script and checked the results myself.
+- The model is Llama 3.2 running  through Ollama at temperature 0. The random sample uses seed 42.
+- Use requirements.txt to make sure you have all Python packages. 
+- I wrote these scripts with some help from Claude(I put it in the comments where I used it) and it also helped me with fixing syntax errors and the test runs. I ran every script and checked the results myself.
 
